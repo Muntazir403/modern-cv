@@ -1,0 +1,189 @@
+.body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+#imgg{
+    display: flex;
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+.main{
+    width: 100%;
+    height: 700px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(255, 255, 255);
+    
+}
+.main-0{
+    width: 250px;
+    height: 700px;
+    background-color: rgb(0, 41, 151);
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    position: relative;
+    margin-top: 10px;
+    margin-left: 0px;
+}
+.main-1{
+     width: 400px;
+    height: 700px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    position: relative;
+    margin-top: 10px;
+    margin-left: 0px;
+
+}
+#my_pic{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    position: absolute;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    border: 5px solid white;
+    display: none;
+}
+
+ #showImage_btn{
+    width: 100px;
+    height: 30px;
+    background-color: rgb(0, 0, 0);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    position: absolute;
+    top: 200px;
+    left: 50%;
+    transform: translateX(-50%);
+    cursor: pointer;
+ }
+#skils{
+    width: 200px;
+    height: 30px;
+    background-color: rgb(0, 41, 151);
+    /* color: turquoise; */
+}
+
+ #showSkills_btn{
+     width: 100px;
+    height: 30px;
+    background-color: rgb(0, 0, 0);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    position: absolute;
+    top: 400px;
+    left: 50%;
+    transform: translateX(-50%);
+    cursor: pointer;
+ }
+#my_skills{
+display: none;
+}
+.About{
+    width: 300px;
+    height: 200px;
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    padding: 10px;
+    border-radius: 10px;
+}
+#About_btn{
+    width: 100px;
+    height: 30px;
+    background-color: rgb(0, 0, 0);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    position: absolute;
+    top: 250px;
+    left: 50%;
+    transform: translateX(-50%);
+    cursor: pointer;
+}
+.profile{
+    width: 300px;
+    height: 200px;
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+    position: absolute;
+    top: 300px;
+    left: 50%;
+    transform: translateX(-50%);
+    text-align: center;
+    padding: 10px;
+    border-radius: 10px;
+}
+#profile_btn{
+     width: 100px;
+    height: 30px;
+    background-color: rgb(0, 0, 0);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    position: absolute;
+    top: 550px;
+    left: 50%;
+    transform: translateX(-50%);
+    cursor: pointer;
+}
+.profile_para{
+    display: none;
+}
+#submit_btn{
+     width: 100px;
+    height: 30px;
+    background-color: rgb(0, 0, 0);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    position: absolute;
+    top: 660px;
+    left: 50%;
+    transform: translateX(-50%);
+    cursor: pointer;
+}
+#form_btn{
+     width: 100px;
+    height: 30px;
+    background-color: rgb(0, 0, 0);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    position: absolute;
+    top: 470px;
+    left: 45px;
+    transform: translateX(-50%);
+    cursor: pointer;
+}
+#showImage_btn:hover,
+#showSkills_btn:hover,
+#About_btn:hover,
+#submit_btn:hover,
+#profile_btn:hover,
+#form_btn:hover {
+    background-color: rgb(82, 223, 1);
+    color: rgb(0, 0, 0);
+    border: 1px solid black;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+#intro_para{
+    display: none;
+}
+ul{
+    list-style: none;
+}

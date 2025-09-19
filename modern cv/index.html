@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>my_cv</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    
+    <div class="main">
+        <div class="main-0">
+            <img src="./img/pic.jfif" id="my_pic" alt="" >
+            <div class="btn-img">
+                <button onClick="showImage()" id="showImage_btn">Show Image</button>
+            </div> 
+            <div class="skills" style="background-color: rgb(0, 41, 151); margin-top: 240px;height: 200px; text-align: center;">
+                <h1>skills</h1>
+                <ul id="my_skills">
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                    <li>C++</li>
+                </ul>
+            </div>
+              <div class="btn_skills"> 
+                <button onClick="showSkills()" id="showSkills_btn">Show Skills</button>
+              </div>
+               <h2 style="margin-left:70px; margin-top: 0px;">Contact Me</h2>
+
+    <button onClick="showForm()" type="submit" id="form_btn" style="margin-left: 78px; margin-top: 0px;">Show Form</button>        
+
+    <form id="form">
+        Name:
+        <input id="name" type="text" style="margin-top: 25px; " >
+
+        Email:
+        <input id="email" type="email"style="margin-top: 25px;" >
+        <br>
+        Message:
+        <input id="msg" type="text" style="margin-top: 25px;"  >
+        <br>
+        <input onClick="checkForm()" id="submit_btn" type="button" value="Submit" >
+    </form>
+
+                    
+        
+        </div>
+        <div class="main-1">
+            <div class="About">
+            <h1 id="About_heading">About</h1>
+                <ul  id="show_About" style="display: none;" >
+                    <li>name :Muntazir Mehdi</li>
+                    <li>age : 20 years</li>
+                    <li>education : Bachelors in Computer Science</li>
+                    <li>address : Karachi, Pakistan</li>
+                    <li>phone : +92 3**********</li>
+                    <li>email :muntubai@gmail.com </li>
+                </ul>
+
+
+
+
+            </div>
+        <button onclick="showAbout()" id="About_btn" >Show About</button>
+        <div class="profile">
+            <h1 id="profile_heading">Profile</h1>
+            <p id="profile_para" style="display: none;">A highly motivated and skilled individual with a strong passion for web development. Proficient in HTML, CSS, JavaScript and C++. Eager to learn and grow in the field of frontend development.</p>
+
+        </div>
+        <button onclick="showProfile()" id="profile_btn">show profile</button>
+        </div>
+        <div class="main-2">
+
+        </div>
+
+    </div>
+</body>
+<script src="app.js"></script>
+</html>
